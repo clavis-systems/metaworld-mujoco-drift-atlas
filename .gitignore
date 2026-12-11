@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dati/
+dati_politiche/
+dati_lerobot/
+venv-*/

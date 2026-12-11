@@ -1,0 +1,129 @@
+{
+  "controllo_nullo": true,
+  "motori_mujoco": [
+    "3.3.7",
+    "3.3.7"
+  ],
+  "nullo_superato": true,
+  "passi": 100,
+  "semi": 50,
+  "sha256_confronto": "6162240c20e929b3ae77e63ed7e32ee7c97ad8637d5772180e39701054a6e768",
+  "sha256_misura": "b28eb7de7393c9a67ef11add2a250eba5ca0b0a1fa48ccefa3c8bd8c2d518326",
+  "soglia_oggetti_cm": 0.1,
+  "suite": "aloha",
+  "task": {
+    "AlohaInsertion-v0": {
+      "classe_task": "identico",
+      "fasi": {
+        "casuale_K": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "reset": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "traiettoria": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "zero_K": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        }
+      },
+      "primi_passi_oltre_soglia": [],
+      "reward_e_success": {
+        "max_reward_assoluto": 0.0,
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_reward_diverso_a_byte": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0
+      },
+      "semi_con_almeno_un_campo_diverso": 0
+    },
+    "AlohaTransferCube-v0": {
+      "classe_task": "identico",
+      "fasi": {
+        "casuale_K": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "reset": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "traiettoria": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "zero_K": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        }
+      },
+      "primi_passi_oltre_soglia": [],
+      "reward_e_success": {
+        "max_reward_assoluto": 0.0,
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_reward_diverso_a_byte": 0,
+        "semi_riusciti_almeno_una_volta_A": 1,
+        "semi_riusciti_almeno_una_volta_B": 1,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0
+      },
+      "semi_con_almeno_un_campo_diverso": 0
+    }
+  },
+  "versioni_diverse_A_B": {}
+}

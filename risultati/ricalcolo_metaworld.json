@@ -1,0 +1,2007 @@
+{
+  "suite": "metaworld",
+  "semi": 50,
+  "passi": 100,
+  "task": {
+    "assembly-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0755170972568693
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.15784788536690447
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "basketball-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.010773165083202207
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.010773165083202207
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "bin-picking-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.00024526944266065054
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 0.745554273939287
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 0.7455541901890567
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 8,
+          "sfiorati": 42,
+          "max_oggetti_cm": 1.0708846925819537
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "box-close-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.12211892140991931
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 3.3779328576640175
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 7,
+          "sfiorati": 43,
+          "max_oggetti_cm": 3.377932828579496
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 4.110384538634601
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "button-press-topdown-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "button-press-topdown-wall-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "button-press-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "button-press-wall-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "coffee-button-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.13399649376576606
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.21468951282012227
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.21468951282012227
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "coffee-pull-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.12736624911191377
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.20353383051493543
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.20353383051493543
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "coffee-push-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.13357803352756165
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.21472520521492047
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.21472520521492047
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "dial-turn-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "disassemble-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 1.0608666302558447
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 1.0608666302558447
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 3.1617428946583446
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "door-close-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "door-lock-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "door-open-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "door-unlock-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "drawer-close-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.06069273445247214
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 20,
+          "sfiorati": 30,
+          "max_oggetti_cm": 6.285064656721618
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 22,
+          "sfiorati": 28,
+          "max_oggetti_cm": 7.888419494587506
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 1,
+        "passi_1_a_0": 30,
+        "semi_con_cambio_success": 3,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 1,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 1,
+        "semi_riusciti_almeno_una_volta_A": 5,
+        "semi_riusciti_almeno_una_volta_B": 4
+      }
+    },
+    "drawer-open-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 5.551115123125783e-14
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 5.551115123125783e-14
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 5.551115123125783e-14
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 5.551115123125783e-14
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "faucet-close-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "faucet-open-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "hammer-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0025036660997890163
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 3,
+          "sfiorati": 47,
+          "max_oggetti_cm": 0.3422665741268366
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 4,
+          "sfiorati": 46,
+          "max_oggetti_cm": 0.3422665741268366
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "hand-insert-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.07737214075522499
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 3,
+          "sfiorati": 47,
+          "max_oggetti_cm": 1.2238647400091238
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 1.38628274939739
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "handle-press-side-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.018546380468784096
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 1.061745524208943
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 3,
+          "sfiorati": 47,
+          "max_oggetti_cm": 1.0946799360340265
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "handle-press-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 2,
+          "sfiorati": 48,
+          "max_oggetti_cm": 1.793298089120482
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 15,
+          "sfiorati": 35,
+          "max_oggetti_cm": 1.8913456561513553
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 29,
+          "sfiorati": 21,
+          "max_oggetti_cm": 1.9032804401534376
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 1,
+        "semi_riusciti_almeno_una_volta_B": 1
+      }
+    },
+    "handle-pull-side-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0009950203149977632
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.059137620578866845
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "handle-pull-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.11238083696762241
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.22214267945168537
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "lever-pull-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "peg-insert-side-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.010949026111559294
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.06338021064823297
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.08741638985218644
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "peg-unplug-side-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 2,
+          "sfiorati": 48,
+          "max_oggetti_cm": 0.1760742552927413
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 5,
+          "sfiorati": 45,
+          "max_oggetti_cm": 0.24175863089975577
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 10,
+          "sfiorati": 40,
+          "max_oggetti_cm": 0.24715931436373823
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "pick-out-of-hole-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.010225885460870636
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.010225890608420662
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.010225964871032507
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "pick-place-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05723425307333581
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05724751446218603
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05860204042301081
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "pick-place-wall-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.057386969167713305
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.19601160149149088
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.19601160149149088
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "plate-slide-back-side-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "plate-slide-back-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "plate-slide-side-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.01006813769451535
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.013653936836759714
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "plate-slide-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.01006813769451535
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.013653936836759714
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "push-back-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031977441784965255
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031975634943118975
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031975634943118975
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031977441784965255
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "push-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05561826276326218
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05766643684902137
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.057336356005407554
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0585099993621492
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "push-wall-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05561826276326218
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05741943212236589
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.27031935444436467
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.27031935444436467
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "reach-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05723425307333581
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05724751446218603
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.05860204042301081
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "reach-wall-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.13290802840949675
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.20915764439859
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.24480194907590597
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "shelf-place-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031977441784961785
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031975634943115505
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 1.4273319758151573
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 1.4273319758151573
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "soccer-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "stick-pull-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 14.193218019396797
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 8.098987189417956
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 20.409730837384437
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "stick-push-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 14.193218019396797
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 8.098987189417956
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 20.409730837384437
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "sweep-into-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.003256408051607873
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.003197563494315714
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 3,
+          "sfiorati": 47,
+          "max_oggetti_cm": 0.27574051048196646
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 3,
+          "sfiorati": 47,
+          "max_oggetti_cm": 0.7065593032941793
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "sweep-v3": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0031975637122917764
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.003197563494310059
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.1350619778277354
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "window-close-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "window-open-v3": {
+      "classe_task": "sfiorato",
+      "fasi": {
+        "reset": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.0
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    }
+  }
+}

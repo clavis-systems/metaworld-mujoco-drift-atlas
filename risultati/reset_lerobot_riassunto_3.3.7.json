@@ -1,0 +1,4347 @@
+{
+  "codifica_traccia": "SHA-256 dei byte JSONL decompressi, LF incluso",
+  "fonte_lerobot": {
+    "consultata": "2026-12-10",
+    "ref": "main"
+  },
+  "formato": 1,
+  "impostazioni": {
+    "MUJOCO_GL": "disable",
+    "azione": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "batch_size": 1,
+    "camera_name": "corner2",
+    "camera_pos": [
+      0.75,
+      0.075,
+      0.7
+    ],
+    "eval_max_episode_steps": null,
+    "frame_skip": 5,
+    "indice_train_task": 0,
+    "max_episode_steps": 500,
+    "osservazioni": "stato MuJoCo",
+    "render_mode": "rgb_array",
+    "reward_function_version": "v2",
+    "seme_mt1": 42
+  },
+  "motore_mujoco": "3.3.7",
+  "pacchetti": {
+    "absl-py": "2.5.1",
+    "attrs": "26.1.0",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "cloudpickle": "3.1.3",
+    "dm-control": "1.0.34",
+    "dm-env": "2.0",
+    "dm-tree": "0.1.10",
+    "etils": "1.15.0",
+    "farama-notifications": "0.0.6",
+    "fsspec": "2026.9.0",
+    "glfw": "2.11.1",
+    "gym-aloha": "0.1.5",
+    "gymnasium": "1.4.0",
+    "idna": "3.21",
+    "imageio": "2.38.2",
+    "imageio-ffmpeg": "0.8.2",
+    "labmaze": "1.0.6",
+    "lxml": "6.2.1",
+    "metaworld": "3.0.0",
+    "mujoco": "3.3.7",
+    "numpy": "2.3.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "26.3.1",
+    "protobuf": "7.37.0",
+    "psutil": "7.2.2",
+    "pyopengl": "3.1.10",
+    "pyparsing": "3.3.3",
+    "requests": "2.34.2",
+    "scipy": "1.18.1",
+    "setuptools": "84.2.1",
+    "tqdm": "4.70.1",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0",
+    "wrapt": "2.5.2",
+    "zipp": "4.1.2"
+  },
+  "passi": [
+    10,
+    50,
+    500
+  ],
+  "piattaforma": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "protocollo": "lerobot-metaworld-stick-azioni-nulle",
+  "python": "3.12.15 (main, Oct  9 2026, 15:22:32) [Clang 22.1.3 ]",
+  "semi": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1032,
+    1033,
+    1034,
+    1035,
+    1036,
+    1037,
+    1038,
+    1039,
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049
+  ],
+  "sha256_script": "ab86a4007410d60b47815693b0cb441ddf8a9a0d1ab33a01f9844ddbbd465373",
+  "task": {
+    "stick-pull-v3": {
+      "episodi": [
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07184544013581484,
+                0.6253681552191594,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1000,
+          "sha256_traccia": "a856a7e6a01ede4564f478cd710815cabf4c6e101e22113c60f32cac9e338136",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03698990006269333,
+                0.5598562133520975,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1001,
+          "sha256_traccia": "dbbc009321672800d7ab9efe6315a55ee12f3deecbe3801f82f74edddfe5b554",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.08127815983354192,
+                0.5619652379036879,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1002,
+          "sha256_traccia": "822fe3c19160ef7ebf4726f4461c55f8256363926cbbd7b7bd569f44e0b650a2",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06595628004959199,
+                0.6097540588498156,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1003,
+          "sha256_traccia": "666ed5b16099f1fc1e31f0eade2ea94c64cc3117c855cfe36a67601af3e670c0",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0874507659940427,
+                0.6060476667438442,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1004,
+          "sha256_traccia": "3eb91a75c536434c3228e596cdca044b1509c922b94c1168d461cb6be65b8995",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.08377652959098421,
+                0.5996804654778712,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1005,
+          "sha256_traccia": "160811197014b1bd3b17aaa5f10b9806affbba4c018cf96cebe30ca838db14bf",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.059422661073718054,
+                0.5856435682170844,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1006,
+          "sha256_traccia": "4862e36e3488a98055af500e66d459a854c3d493a01b94db435c81d5be9189f8",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05488191403311519,
+                0.5697618573599996,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1007,
+          "sha256_traccia": "2bebb88833d10bfa51f09ee2478335bc3648f0064558735db487c2ae8178181c",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0601126396015314,
+                0.5522736620301529,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1008,
+          "sha256_traccia": "eee8d80507161ca26a945980142d65bf246e2c75a1f9aa9c01b5551239f0d80f",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04376762088348321,
+                0.5997966216928906,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1009,
+          "sha256_traccia": "cb7881a9b51f642ebe3e6a980ba49db3a0f5880c7331a83215c5a9f8e072b0b4",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05905783516627097,
+                0.6064914932120011,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1010,
+          "sha256_traccia": "4a3a76ac7b528d9d66b0352fd36f9b0637c8e293fb819a21b1b2f53cca0eae1a",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05809136951480637,
+                0.6482414802383241,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1011,
+          "sha256_traccia": "e7f031268658223870aeea3a79a8885406fc3301871d2a2e76c98bcac9b6a0b8",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04223092383715933,
+                0.5632002023489132,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1012,
+          "sha256_traccia": "22b1615834ff682a66c5e81e46f9f4c7c9575a4006049ae0a8ae656eea93b61c",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04760708724851214,
+                0.6069856714631537,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1013,
+          "sha256_traccia": "b01ade6ac77de8fbad18c99d0905d9fa3a157def12ca60d8c2187ffbbe1adec6",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.015667253752317534,
+                0.6147478313468204,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1014,
+          "sha256_traccia": "db344dc3c03d86780f065070770d0f471bdb850aaffa9318789f9ee8a29fd40a",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06485699587120727,
+                0.6193866049661075,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1015,
+          "sha256_traccia": "eec06bc8c321ba60f95f927a9b05e1dfb2653bc2b5626e68e224920df5592c92",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0062644249151761755,
+                0.6077847468444286,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1016,
+          "sha256_traccia": "2b4edc5bda343f04c016d3fffed394e45720997d7a2d1e608ef68fedb0bcf1e9",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.038766343623597925,
+                0.5970489291666887,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1017,
+          "sha256_traccia": "310d147160ccec596199ab167260a16167f4f0911eace167cf5d532b072a86a6",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.071088107096353,
+                0.609924522760747,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1018,
+          "sha256_traccia": "adfeb39e1281bfacbba642b315ac2513577c2e3ba93dd3bf6693e0578ef6f8ab",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0731239342903064,
+                0.560051659118022,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1019,
+          "sha256_traccia": "3d2a84b737fc417b4ed4e302fbf16e6f492023e8b6922f46b6881afba3000cd2",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0510530884255929,
+                0.6043309446124078,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1020,
+          "sha256_traccia": "92630c7c549d132ce3cbb0ee8302ab056228ede3fd001899cf2be843930fa5ee",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.02964849092991577,
+                0.6075735295223079,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1021,
+          "sha256_traccia": "0e218ba7dfada7037a47c7179fbdbc03e1453db21ca8356a8061aa717e3c2339",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.021159137836192776,
+                0.5879926068447741,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1022,
+          "sha256_traccia": "d9ee1587b1e9b56ce1c19ed7f2c82a56c65862b6120f4d47fe101b478d943ab9",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.09122991436025539,
+                0.5767319612144787,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1023,
+          "sha256_traccia": "a61b2e18fbddda56eb2a41037f10e871b91c9868d93f01bf36fe2c3f875d5a26",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.011360066855144194,
+                0.6312363699629385,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1024,
+          "sha256_traccia": "700920137f2241cbe93c2e1e9dbd7d4ab6717c5ca64c47118cea6e90b16a1627",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03486100376517491,
+                0.5505810524406944,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1025,
+          "sha256_traccia": "7b65f7ea5e31ee3bfb479e80dab4161b250f7ea284245e088c3bcd944dc38b99",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.056634383759652275,
+                0.567269472870865,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1026,
+          "sha256_traccia": "5be4bab30a02328cfa5f175d65bd2df9a2370d65ce9aa8a6c8cc60761154fa76",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06407082153996213,
+                0.5610693772988073,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1027,
+          "sha256_traccia": "08e3c4fa25d633085487f04d9decde7d239777025d5cd95399795d5387a2842a",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.001435893287458967,
+                0.5943096158210283,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1028,
+          "sha256_traccia": "17703aff6b297ba98256b06a9237633c3d21f9db8d7a5594fb8ae9f53452b9d0",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04628232291219889,
+                0.5737288484359513,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1029,
+          "sha256_traccia": "0b19a4b288f5f6dfc5ed291dc3f68a629a793d156115cee2ba336d7d9234102f",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07044123615734472,
+                0.5541425908660462,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1030,
+          "sha256_traccia": "3f883fcf00ac8c3024d43ad1159830f85303220231437d1f872c9a848e0ad0c7",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.09458018791103949,
+                0.5793613235563863,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1031,
+          "sha256_traccia": "2727d2fe712117e291e04465d40b3efedc4934e14c6ba09c9f95e4c38b05fb44",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.09658321571231324,
+                0.5748288717510868,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1032,
+          "sha256_traccia": "8ecc4851403f6e6f7bd2b7b243a95cc1bb2eeb1986398b824bac75bd870a0806",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03949661620030448,
+                0.5788074553392965,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1033,
+          "sha256_traccia": "2b36178f360ddbe4ab4fc526e1aeea16c4107b8c0fffcdc567221e16f9bca681",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.09122540987946744,
+                0.5656567359549453,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1034,
+          "sha256_traccia": "ed5d7d691aef514ffa2d8bb93e18ad75dae503d34c6834e066aa4913d360b573",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.012702031716405646,
+                0.5988571883113499,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1035,
+          "sha256_traccia": "71cf94133a8a7cd2a0d365c87d90a0d17052147e96621b9293f50539fd292e87",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.08884068370957014,
+                0.6298071848147799,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1036,
+          "sha256_traccia": "bd532f28ffacc0a90b5a9f7bcf83ec33cb8dd72768bd22031dde3e121c2055eb",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.010067574555406009,
+                0.6348074446287654,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1037,
+          "sha256_traccia": "433bc2903a5ae0c6afde0cf0970e9006f5ca2c1f44b4253e4fa177d80dff1c82",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.025008024457054592,
+                0.6440229197580556,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1038,
+          "sha256_traccia": "b58f7f92c62e12f625f7a0f5ffdd142d250d6999af6e0523fd3f1f1a50fbb97c",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03319833849321255,
+                0.6162495841821689,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1039,
+          "sha256_traccia": "d9d8ed6c8fe364e62cb950fd50763e62487beaf2671081de2105d0321bfe02d3",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.016970303771231543,
+                0.589992528398735,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1040,
+          "sha256_traccia": "038eae7e1d2b8decb4e63ffc385969274f43586b0e5c968fad65112084d96678",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.013376639919474576,
+                0.6204102222279066,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1041,
+          "sha256_traccia": "36c75efd3edf21f6f93e4fe199027e40495879cd9109e9a2ff9a7cc5fcea0c04",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0465227655321547,
+                0.6102492168566624,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1042,
+          "sha256_traccia": "dba127d684ab7623ad04526a2758cf794511db1d5fb9340b66ff17a5e60e3a5f",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06966838263315846,
+                0.6334565151459448,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1043,
+          "sha256_traccia": "623610150e74f9b944283f4d0d09cf1ed55921bff346e32400acf4280f586b59",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03438348729486615,
+                0.6150423968002888,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1044,
+          "sha256_traccia": "19eee3193fd2ad6e164f785120723f7d3909b5affe89e6b4f23881ba9d8237a5",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06501634919585075,
+                0.5608444135895542,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1045,
+          "sha256_traccia": "ed334850e36d2679a3cf5c6182b6e30faf2462dfa9241e04db321fdfa2afc597",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0891852671216563,
+                0.6370195819887136,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1046,
+          "sha256_traccia": "2409a2fd45f30fba3532fd75a8cd5b2a6581fff297f09e15e15ba6006de5a0ee",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.095256570618361,
+                0.6194916939763779,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1047,
+          "sha256_traccia": "f893ed380fb487ef6562f511f57c0135cf666add27208abc033f8f303ad4aaec",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.09745992652956148,
+                0.5522707542552792,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1048,
+          "sha256_traccia": "f6557d75c50fb4a3ab3ef877a7294290090fc8e68adf27cc691145fcee53b5ac",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05420136336867412,
+                0.6420497040026749,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.69,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1049,
+          "sha256_traccia": "120435b5aec8f46f41ef855d2e7733c7e5009f40aa1deaeaebcf711b4b7fa64d",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        }
+      ],
+      "sha256_tracce": "54db208104b51d040c61e2c899c0ef343951fd6faca6ae1552a1b917da6307c7",
+      "traccia": "stick-pull-v3.jsonl.gz"
+    },
+    "stick-push-v3": {
+      "episodi": [
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06592272006790742,
+                0.6101472620876638,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1000,
+          "sha256_traccia": "74901470d3e5f4a079961c16b8989b960eb08b2f7770a459a6d95b8b596dba22",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04849495003134666,
+                0.5839424853408389,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1001,
+          "sha256_traccia": "614c1b78d33e31dd2dfed128cb58f01179c273493c6d7d56b7973fac6aab1b63",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07063907991677096,
+                0.5847860951614751,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1002,
+          "sha256_traccia": "6c4af9eda5ad5f345ed14d1d2a35baf3db47bf1b8199ed44aecf720b8421507a",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06297814002479599,
+                0.6039016235399263,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1003,
+          "sha256_traccia": "4d298363b71c7fcd18451dff22167c49bdff4663eb2aabe96eb12bd50f2e1824",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07372538299702135,
+                0.6024190666975376,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1004,
+          "sha256_traccia": "7f873bfeb62e98d58999e133d4fa1f124e5ba4cbdfd1f133b98069e07dbd2231",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07188826479549211,
+                0.5998721861911485,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1005,
+          "sha256_traccia": "1045c1e9078711f5a3a756aa50ad60ac0dbcdc86c236aedc996ab388d7581ad1",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05971133053685902,
+                0.5942574272868337,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1006,
+          "sha256_traccia": "27ac0d6202fab1a34b16d5e78106ad2e2c0e689c191403031673341d5de92ae4",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05744095701655759,
+                0.5879047429439999,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1007,
+          "sha256_traccia": "747f06d92c76d2dbe6315d1a868c5fcccf155556f16dfaab883561246c40af05",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0600563198007657,
+                0.5809094648120611,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1008,
+          "sha256_traccia": "c9ea6986e9493211af679d14d32f199963fc476f3173e587134110bc7d0afc98",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.051883810441741604,
+                0.5999186486771562,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1009,
+          "sha256_traccia": "b0facaa0b25de8b1f1c458f9cec207a7fd7f4f8677d6221846b22ce8d2a30de5",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.059528917583135485,
+                0.6025965972848004,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1010,
+          "sha256_traccia": "c87edf2fa522082590cea5b12fc8b2bfe72f67a097cdb3095828c259ec4e2b62",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05904568475740318,
+                0.6192965920953296,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1011,
+          "sha256_traccia": "7a12bfd653e4fbd08bfc7e551aa92dd64d734606538cec4b2973a506ca86a67b",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.051115461918579665,
+                0.5852800809395653,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1012,
+          "sha256_traccia": "0f55c61d27003cc0574eef92654351236e9737c90b3912b896aedf294e3478c9",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05380354362425607,
+                0.6027942685852614,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1013,
+          "sha256_traccia": "dd8fd78a1a00de994320cb8d4ec9edb378d375d750f3b6ae0822101ba47c0f84",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.037833626876158766,
+                0.6058991325387282,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1014,
+          "sha256_traccia": "5b2adda6c48caabbd3dce5f830b3d8de6c50123ac4ab75986a776f3d8e8ba414",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.062428497935603636,
+                0.607754641986443,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1015,
+          "sha256_traccia": "70ea964c6780c1c65c365cce8dd62ee2c3f951bd398b8937312d69c5a582b0c3",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03313221245758809,
+                0.6031138987377714,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1016,
+          "sha256_traccia": "70990d39b68d71f7d46ea3928886724879c71c05630050f3e1cfd42619f029c5",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.049383171811798965,
+                0.5988195716666754,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1017,
+          "sha256_traccia": "7ce139ef078b9ac6fa9576218c4fe1264f3acb2aee324add93dea674330998c1",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0655440535481765,
+                0.6039698091042988,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1018,
+          "sha256_traccia": "606e0aecd2258d196ca600bbd83ffd2626f3cb1f454c7c50746722d7033ee30c",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.0665619671451532,
+                0.5840206636472087,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1019,
+          "sha256_traccia": "ee6d1ed5296c8464a73004e6eeb2baf2ce6e62b291b281ec744b21085af1ee99",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.055526544212796444,
+                0.601732377844963,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1020,
+          "sha256_traccia": "4d423145561c1f4086dae8961275956c86e9eaa447732fda6e9fc3ed91f9b958",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04482424546495788,
+                0.6030294118089231,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1021,
+          "sha256_traccia": "95d6142e363d444169d727f11431bddcb6b39fd051cb7df206b6a9b5d2f91838",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04057956891809639,
+                0.5951970427379095,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1022,
+          "sha256_traccia": "02a2aba6d9586cad5d51c320aff147283f4d461cd77db86f9cf5e8b9156d46d6",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07561495718012769,
+                0.5906927844857914,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1023,
+          "sha256_traccia": "3093f728fea8d35c8fd0fda8de03443647c460e46e1cc6f17fa4b08f8ae0624c",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.035680033427572096,
+                0.6124945479851753,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1024,
+          "sha256_traccia": "06c0fd301524e7d3c31e47d9bac8330a7bf3faac0e110189b79d484b064a74e6",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.047430501882587454,
+                0.5802324209762777,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1025,
+          "sha256_traccia": "df03ca1db5acbce4bf8fdfc4095c62928dc0a2360ac4e4122c45cc7a07049cdf",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05831719187982613,
+                0.586907789148346,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1026,
+          "sha256_traccia": "c8dba23b1a8fa9e60d888973b3e4998371df6a2c9a67efded2d5c294d22d0873",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.062035410769981064,
+                0.5844277509195229,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1027,
+          "sha256_traccia": "74baf3a2b5dd9919da63d9f14542f9f8f5ba8c045f055c84c49c3bc7876dbf83",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.030717946643729482,
+                0.5977238463284112,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1028,
+          "sha256_traccia": "2d8bd526186b8a4cb0943413c6fe9b7b349d0e5f3f79a5aa64d11a3017ad213e",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05314116145609944,
+                0.5894915393743805,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1029,
+          "sha256_traccia": "bb717feb4a8033bb76c2a957b8169a085d5c34ee7bc738fb693831933f205b6d",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06522061807867235,
+                0.5816570363464184,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1030,
+          "sha256_traccia": "7010512e4ef982247e1bd59ef3252050c52f377f8e07172e140cf54defc6c63e",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07729009395551974,
+                0.5917445294225545,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1031,
+          "sha256_traccia": "cae26c72a5eac5e16e8f7d739531c3de279e6f6eefcbcf92e82f3b8c453427b0",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07829160785615662,
+                0.5899315487004346,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1032,
+          "sha256_traccia": "5b593396ec83ee4a977f9aaa6121af11d4a4528598b099c3730f78dba0d13f2f",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04974830810015224,
+                0.5915229821357185,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1033,
+          "sha256_traccia": "6a065ce6af84ae0da62b4915d356aeeb0a54224230e00e8558a995dd26a83dc6",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07561270493973372,
+                0.5862626943819781,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1034,
+          "sha256_traccia": "326e83018b0092649ab20ad8adae51aa46af55006e32cebc36d238da7afde072",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03635101585820282,
+                0.59954287532454,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1035,
+          "sha256_traccia": "cb0f073eac90cb92a0e0cc01dc2d9c00b652a79f44498c721a3b68a82e7b43c7",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07442034185478506,
+                0.6119228739259119,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1036,
+          "sha256_traccia": "cd5eddbdd224d04dceadf76741e8c403def3e3f94f5015e6fdee4329a05ebdcb",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.035033787277703,
+                0.6139229778515061,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1037,
+          "sha256_traccia": "831405f7c38135fe62bbaf3932c9502655a2aa128e2f26aa0827bc7be666a017",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.042504012228527295,
+                0.6176091679032222,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1038,
+          "sha256_traccia": "79ad11c896eafd9a322fcae0825abced161a2c13fb62580d41243e778590b2ab",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.04659916924660627,
+                0.6064998336728675,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1039,
+          "sha256_traccia": "65e337387f615682c284a495e36e6346ab95271faa31b2c75a8bd97abd969f82",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03848515188561577,
+                0.5959970113594939,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1040,
+          "sha256_traccia": "568a4b816ebe5f9b3b399c7b6260775a43787aab37033294855e3e84fc8f0f8d",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.03668831995973729,
+                0.6081640888911627,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1041,
+          "sha256_traccia": "3577111ba2e37a4d6c3ab0ddf9614300d9844c8d32d11d604e4cf6472b5e4ac3",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05326138276607735,
+                0.604099686742665,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1042,
+          "sha256_traccia": "6a1825bb9ca7f433ecf8c4a1d9039e2aeaee67a638f534455eb8e55b65e4d23a",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06483419131657922,
+                0.6133826060583779,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1043,
+          "sha256_traccia": "9999db7bc01095ba1805ea63987d1b7753eba0b0732f94efff4af07644b7c819",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.047191743647433074,
+                0.6060169587201155,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1044,
+          "sha256_traccia": "64c9782675b6155c66730d218a6f0d4562eb1d992a5507f80ca3967c61bfd956",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.06250817459792538,
+                0.5843377654358216,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1045,
+          "sha256_traccia": "3c3100f6423f7f20a9c39fa2c58bf7a9efb73711e660a5fc3a64d95aaeca7c42",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07459263356082814,
+                0.6148078327954855,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1046,
+          "sha256_traccia": "dbb819ed7e5a84058ec004c83ea52dcc7cb77115f6a226c72cb710e83569feb4",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07762828530918049,
+                0.6077966775905511,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1047,
+          "sha256_traccia": "52ea9c188293bb853021a75e1c350f02b3008457806e8b0668dd638424c3a3b8",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.07872996326478074,
+                0.5809083017021116,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1048,
+          "sha256_traccia": "acb362bb8d466ea26982cac9927490c5d475ef6a918a047de06f4dbe0d722506",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        },
+        {
+          "delta_x_m": {
+            "10": 0.0,
+            "50": 0.0,
+            "500": 0.0
+          },
+          "passi_eseguiti": 500,
+          "posa_reset": {
+            "bastone": {
+              "quat_wxyz": [
+                1.0,
+                -6.566461167318503e-19,
+                3.014033338668799e-17,
+                -9.83830706901393e-28
+              ],
+              "xyz_m": [
+                -0.05710068168433706,
+                0.6168198816010699,
+                0.02
+              ]
+            },
+            "thermos": {
+              "quat_wxyz": [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "xyz_m": [
+                0.2,
+                0.6,
+                0.0
+              ]
+            }
+          },
+          "qvel_15_m_s": 0.0,
+          "seme": 1049,
+          "sha256_traccia": "6cbd28e7cde3e0741b65cad78bc0a1874a70a3a1042c760fea1f3ab324d3221a",
+          "successo": false,
+          "terminato": false,
+          "troncato": true
+        }
+      ],
+      "sha256_tracce": "4534ac27b815ea8e0ca901e66120846e8a1f4f8d4e44b34f9477acc50e08df19",
+      "traccia": "stick-push-v3.jsonl.gz"
+    }
+  }
+}

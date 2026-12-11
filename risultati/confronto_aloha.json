@@ -1,0 +1,721 @@
+{
+  "controllo_nullo": false,
+  "motori_mujoco": [
+    "3.3.7",
+    "3.8.1"
+  ],
+  "passi": 100,
+  "semi": 50,
+  "sha256_confronto": "6162240c20e929b3ae77e63ed7e32ee7c97ad8637d5772180e39701054a6e768",
+  "sha256_misura": "b28eb7de7393c9a67ef11add2a250eba5ca0b0a1fa48ccefa3c8bd8c2d518326",
+  "soglia_oggetti_cm": 0.1,
+  "suite": "aloha",
+  "task": {
+    "AlohaInsertion-v0": {
+      "classe_task": "colpito",
+      "fasi": {
+        "casuale_K": {
+          "colpiti": 50,
+          "identici": 0,
+          "max_oggetti_cm": 3366.065202824748,
+          "max_orientazione_gradi": 178.34003140399213,
+          "max_qpos_assoluto": 28.357241951134,
+          "max_qvel_assoluto": 123.54973170182204,
+          "sfiorati": 0
+        },
+        "reset": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "traiettoria": {
+          "colpiti": 50,
+          "identici": 0,
+          "max_oggetti_cm": 3366.065202824748,
+          "max_orientazione_gradi": 179.9863431214691,
+          "max_qpos_assoluto": 28.357241951134,
+          "max_qvel_assoluto": 545.1861645391348,
+          "sfiorati": 0
+        },
+        "zero_K": {
+          "colpiti": 0,
+          "identici": 0,
+          "max_oggetti_cm": 0.01068936093897193,
+          "max_orientazione_gradi": 0.022084263835797837,
+          "max_qpos_assoluto": 0.004529312692935078,
+          "max_qvel_assoluto": 0.06740658281316275,
+          "sfiorati": 50
+        }
+      },
+      "primi_passi_oltre_soglia": [
+        {
+          "cm_al_primo_passo": 7.043901576419645,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 114,
+          "seme": 0
+        },
+        {
+          "cm_al_primo_passo": 2.0953611193248034,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 124,
+          "seme": 1
+        },
+        {
+          "cm_al_primo_passo": 0.739213217609239,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 105,
+          "seme": 2
+        },
+        {
+          "cm_al_primo_passo": 0.2481269108219774,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 109,
+          "seme": 3
+        },
+        {
+          "cm_al_primo_passo": 1.285226813321217,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 106,
+          "seme": 4
+        },
+        {
+          "cm_al_primo_passo": 1.5671038955105772,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 135,
+          "seme": 5
+        },
+        {
+          "cm_al_primo_passo": 0.6347037096272587,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 109,
+          "seme": 6
+        },
+        {
+          "cm_al_primo_passo": 0.6084848698022964,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 121,
+          "seme": 7
+        },
+        {
+          "cm_al_primo_passo": 3.509287185114396,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 121,
+          "seme": 8
+        },
+        {
+          "cm_al_primo_passo": 0.20169786720218497,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 119,
+          "seme": 9
+        },
+        {
+          "cm_al_primo_passo": 4.882434605224076,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 124,
+          "seme": 10
+        },
+        {
+          "cm_al_primo_passo": 0.8142852120534434,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 126,
+          "seme": 11
+        },
+        {
+          "cm_al_primo_passo": 3.919604415743954,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 120,
+          "seme": 12
+        },
+        {
+          "cm_al_primo_passo": 0.43638905524148164,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 141,
+          "seme": 13
+        },
+        {
+          "cm_al_primo_passo": 1.6012795849425738,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 122,
+          "seme": 14
+        },
+        {
+          "cm_al_primo_passo": 0.7259222649142394,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 105,
+          "seme": 15
+        },
+        {
+          "cm_al_primo_passo": 2.3355982095786287,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 106,
+          "seme": 16
+        },
+        {
+          "cm_al_primo_passo": 0.17666446293230484,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 147,
+          "seme": 17
+        },
+        {
+          "cm_al_primo_passo": 3.2632230611713844,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 111,
+          "seme": 18
+        },
+        {
+          "cm_al_primo_passo": 0.6562990550002179,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 108,
+          "seme": 19
+        },
+        {
+          "cm_al_primo_passo": 0.8096153705432213,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 20
+        },
+        {
+          "cm_al_primo_passo": 0.18510977499693596,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 108,
+          "seme": 21
+        },
+        {
+          "cm_al_primo_passo": 1.0622373711081252,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 22
+        },
+        {
+          "cm_al_primo_passo": 2.504778843879014,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 111,
+          "seme": 23
+        },
+        {
+          "cm_al_primo_passo": 4.260763570719326,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 130,
+          "seme": 24
+        },
+        {
+          "cm_al_primo_passo": 11.562369243649716,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 129,
+          "seme": 25
+        },
+        {
+          "cm_al_primo_passo": 0.22509131502123025,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 131,
+          "seme": 26
+        },
+        {
+          "cm_al_primo_passo": 5.696850184667828,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 123,
+          "seme": 27
+        },
+        {
+          "cm_al_primo_passo": 6.443634747957941,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 115,
+          "seme": 28
+        },
+        {
+          "cm_al_primo_passo": 2.232846872841736,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 29
+        },
+        {
+          "cm_al_primo_passo": 0.8189705792214409,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 105,
+          "seme": 30
+        },
+        {
+          "cm_al_primo_passo": 0.3929017635829376,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 105,
+          "seme": 31
+        },
+        {
+          "cm_al_primo_passo": 5.1689748134565665,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 32
+        },
+        {
+          "cm_al_primo_passo": 1.12478752569335,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 114,
+          "seme": 33
+        },
+        {
+          "cm_al_primo_passo": 1.9032058705296617,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 106,
+          "seme": 34
+        },
+        {
+          "cm_al_primo_passo": 0.6840677780612326,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 116,
+          "seme": 35
+        },
+        {
+          "cm_al_primo_passo": 6.971328226465082,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 36
+        },
+        {
+          "cm_al_primo_passo": 1.013783359864033,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 37
+        },
+        {
+          "cm_al_primo_passo": 0.43655007600579493,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 113,
+          "seme": 38
+        },
+        {
+          "cm_al_primo_passo": 2.8538140422971554,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 39
+        },
+        {
+          "cm_al_primo_passo": 0.256119202662373,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 40
+        },
+        {
+          "cm_al_primo_passo": 3.673827928661577,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 113,
+          "seme": 41
+        },
+        {
+          "cm_al_primo_passo": 0.4486657368458222,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 141,
+          "seme": 42
+        },
+        {
+          "cm_al_primo_passo": 1.2031449959234366,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 144,
+          "seme": 43
+        },
+        {
+          "cm_al_primo_passo": 1.3825606567558089,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 128,
+          "seme": 44
+        },
+        {
+          "cm_al_primo_passo": 0.39120414422554767,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 128,
+          "seme": 45
+        },
+        {
+          "cm_al_primo_passo": 0.5468486018591387,
+          "corpo_a_massima_distanza_al_primo_passo": "socket",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 46
+        },
+        {
+          "cm_al_primo_passo": 1.2880437521686785,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 47
+        },
+        {
+          "cm_al_primo_passo": 0.5803105106442282,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 119,
+          "seme": 48
+        },
+        {
+          "cm_al_primo_passo": 0.7160408031290892,
+          "corpo_a_massima_distanza_al_primo_passo": "peg",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 49
+        }
+      ],
+      "reward_e_success": {
+        "max_reward_assoluto": 3.0,
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_reward_diverso_a_byte": 2,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0
+      },
+      "semi_con_almeno_un_campo_diverso": 50
+    },
+    "AlohaTransferCube-v0": {
+      "classe_task": "colpito",
+      "fasi": {
+        "casuale_K": {
+          "colpiti": 47,
+          "identici": 0,
+          "max_oggetti_cm": 3628.8140399481904,
+          "max_orientazione_gradi": 179.67377304532727,
+          "max_qpos_assoluto": 34.565549609938074,
+          "max_qvel_assoluto": 180.67946171321947,
+          "sfiorati": 3
+        },
+        "reset": {
+          "colpiti": 0,
+          "identici": 50,
+          "max_oggetti_cm": 0.0,
+          "max_orientazione_gradi": 0.0,
+          "max_qpos_assoluto": 0.0,
+          "max_qvel_assoluto": 0.0,
+          "sfiorati": 0
+        },
+        "traiettoria": {
+          "colpiti": 47,
+          "identici": 0,
+          "max_oggetti_cm": 3628.8140399481904,
+          "max_orientazione_gradi": 179.98272189146266,
+          "max_qpos_assoluto": 34.565549609938074,
+          "max_qvel_assoluto": 409.8839697827353,
+          "sfiorati": 3
+        },
+        "zero_K": {
+          "colpiti": 1,
+          "identici": 0,
+          "max_oggetti_cm": 0.17159607993222173,
+          "max_orientazione_gradi": 0.12613141901171934,
+          "max_qpos_assoluto": 0.1325210242011401,
+          "max_qvel_assoluto": 0.039529760515121956,
+          "sfiorati": 49
+        }
+      },
+      "primi_passi_oltre_soglia": [
+        {
+          "cm_al_primo_passo": 2.7338503870572755,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 125,
+          "seme": 0
+        },
+        {
+          "cm_al_primo_passo": 2.2782131720151733,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 124,
+          "seme": 1
+        },
+        {
+          "cm_al_primo_passo": 1.246550397307984,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 124,
+          "seme": 2
+        },
+        {
+          "cm_al_primo_passo": 1.4474521192555734,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 126,
+          "seme": 3
+        },
+        {
+          "cm_al_primo_passo": 0.5342784181970304,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 112,
+          "seme": 4
+        },
+        {
+          "cm_al_primo_passo": 3.0186797689960145,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 114,
+          "seme": 5
+        },
+        {
+          "cm_al_primo_passo": 2.3578909628740057,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 188,
+          "seme": 6
+        },
+        {
+          "cm_al_primo_passo": 3.123533853878447,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 121,
+          "seme": 7
+        },
+        {
+          "cm_al_primo_passo": 6.351579992879723,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 121,
+          "seme": 8
+        },
+        {
+          "cm_al_primo_passo": 3.9137901907429518,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 9
+        },
+        {
+          "cm_al_primo_passo": 2.221760145594869,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 152,
+          "seme": 10
+        },
+        {
+          "cm_al_primo_passo": 0.14954366141492031,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 156,
+          "seme": 11
+        },
+        {
+          "cm_al_primo_passo": 3.8992432924271543,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 121,
+          "seme": 12
+        },
+        {
+          "cm_al_primo_passo": 1.7887276209747203,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 116,
+          "seme": 13
+        },
+        {
+          "cm_al_primo_passo": 1.3844651332885216,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 195,
+          "seme": 14
+        },
+        {
+          "cm_al_primo_passo": 0.6544319394504117,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 127,
+          "seme": 15
+        },
+        {
+          "cm_al_primo_passo": 0.10036899750086631,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 5,
+          "seme": 16
+        },
+        {
+          "cm_al_primo_passo": 0.6963453968688429,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 121,
+          "seme": 17
+        },
+        {
+          "cm_al_primo_passo": 1.2198740151469964,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 119,
+          "seme": 18
+        },
+        {
+          "cm_al_primo_passo": 1.3251709387500228,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 108,
+          "seme": 19
+        },
+        {
+          "cm_al_primo_passo": 6.10651050504134,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 20
+        },
+        {
+          "cm_al_primo_passo": 0.14743473307889804,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 4,
+          "seme": 21
+        },
+        {
+          "cm_al_primo_passo": 1.7806428230656008,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 127,
+          "seme": 22
+        },
+        {
+          "cm_al_primo_passo": 0.5556015715750819,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 23
+        },
+        {
+          "cm_al_primo_passo": 1.242509468631262,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 111,
+          "seme": 24
+        },
+        {
+          "cm_al_primo_passo": 2.649326525250636,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 25
+        },
+        {
+          "cm_al_primo_passo": 0.5372785170764975,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 135,
+          "seme": 27
+        },
+        {
+          "cm_al_primo_passo": 1.387749302876476,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 29
+        },
+        {
+          "cm_al_primo_passo": 0.3950243603011324,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 116,
+          "seme": 30
+        },
+        {
+          "cm_al_primo_passo": 8.88576761368045,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 31
+        },
+        {
+          "cm_al_primo_passo": 6.246618882177944,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 32
+        },
+        {
+          "cm_al_primo_passo": 0.42174057773479345,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 145,
+          "seme": 33
+        },
+        {
+          "cm_al_primo_passo": 1.1359167683732956,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 126,
+          "seme": 34
+        },
+        {
+          "cm_al_primo_passo": 5.151784664025059,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 113,
+          "seme": 35
+        },
+        {
+          "cm_al_primo_passo": 11.698984808563356,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 36
+        },
+        {
+          "cm_al_primo_passo": 0.8621024307312952,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 37
+        },
+        {
+          "cm_al_primo_passo": 0.1757111510215663,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 114,
+          "seme": 38
+        },
+        {
+          "cm_al_primo_passo": 7.624575949993869,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 142,
+          "seme": 39
+        },
+        {
+          "cm_al_primo_passo": 0.373687708425494,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 107,
+          "seme": 40
+        },
+        {
+          "cm_al_primo_passo": 6.039020681224514,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 113,
+          "seme": 41
+        },
+        {
+          "cm_al_primo_passo": 6.436384255813264,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 104,
+          "seme": 42
+        },
+        {
+          "cm_al_primo_passo": 7.002255990514257,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 146,
+          "seme": 43
+        },
+        {
+          "cm_al_primo_passo": 0.4898289396104156,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 129,
+          "seme": 44
+        },
+        {
+          "cm_al_primo_passo": 1.398059614583103,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 130,
+          "seme": 45
+        },
+        {
+          "cm_al_primo_passo": 0.7112312981291181,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 118,
+          "seme": 47
+        },
+        {
+          "cm_al_primo_passo": 3.1600899797109956,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 108,
+          "seme": 48
+        },
+        {
+          "cm_al_primo_passo": 3.6525433743874998,
+          "corpo_a_massima_distanza_al_primo_passo": "box",
+          "primo_passo_oltre_1mm": 110,
+          "seme": 49
+        }
+      ],
+      "reward_e_success": {
+        "max_reward_assoluto": 4.0,
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 1,
+        "semi_con_cambio_success": 1,
+        "semi_reward_diverso_a_byte": 10,
+        "semi_riusciti_almeno_una_volta_A": 1,
+        "semi_riusciti_almeno_una_volta_B": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 1,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0
+      },
+      "semi_con_almeno_un_campo_diverso": 50
+    }
+  },
+  "versioni_diverse_A_B": {
+    "dm-control": [
+      "1.0.34",
+      "1.0.41"
+    ],
+    "mujoco": [
+      "3.3.7",
+      "3.8.1"
+    ]
+  }
+}

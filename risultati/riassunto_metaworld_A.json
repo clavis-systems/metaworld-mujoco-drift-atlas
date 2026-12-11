@@ -1,0 +1,3948 @@
+{
+  "formato": 1,
+  "impostazioni": {
+    "MKL_NUM_THREADS": "1",
+    "MUJOCO_GL": "disable",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "motore_mujoco": "3.3.7",
+  "pacchetti": {
+    "absl-py": "2.5.1",
+    "attrs": "26.1.0",
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "cloudpickle": "3.1.3",
+    "dm-control": "1.0.34",
+    "dm-env": "2.0",
+    "dm-tree": "0.1.10",
+    "etils": "1.15.0",
+    "farama-notifications": "0.0.6",
+    "fsspec": "2026.9.0",
+    "glfw": "2.11.1",
+    "gym-aloha": "0.1.5",
+    "gymnasium": "1.4.0",
+    "idna": "3.21",
+    "imageio": "2.38.2",
+    "imageio-ffmpeg": "0.8.2",
+    "labmaze": "1.0.6",
+    "lxml": "6.2.1",
+    "metaworld": "3.0.0",
+    "mujoco": "3.3.7",
+    "numpy": "2.3.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pip": "26.3.1",
+    "protobuf": "7.37.0",
+    "psutil": "7.2.2",
+    "pyopengl": "3.1.10",
+    "pyparsing": "3.3.3",
+    "requests": "2.34.2",
+    "scipy": "1.18.1",
+    "setuptools": "84.2.1",
+    "tqdm": "4.70.1",
+    "typing-extensions": "4.16.0",
+    "urllib3": "2.8.0",
+    "wrapt": "2.5.2",
+    "zipp": "4.1.2"
+  },
+  "passi": 100,
+  "piattaforma": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.12.15 (main, Oct  9 2026, 15:22:32) [Clang 22.1.3 ]",
+  "semi": 50,
+  "sha256_script": "b28eb7de7393c9a67ef11add2a250eba5ca0b0a1fa48ccefa3c8bd8c2d518326",
+  "suite": "metaworld",
+  "task": {
+    "assembly-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "RoundNut",
+          "asmbly_peg",
+          "peg"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "b7d07a5e7a477e799a28c2e0ed997e317169e515e43d0378b308cda7307b76a1"
+    },
+    "basketball-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "bsktball",
+          "basketball",
+          "basket_goal",
+          "basketballhoop",
+          "backboardlink",
+          "hooplink"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "8e5b88fba136ef70383acb08aee469dcb9a3b6e46ac25d188b1eeed0e8d7d1e4"
+    },
+    "bin-picking-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "objA",
+          "bin_start",
+          "binA",
+          "bin_goal",
+          "binB"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "380ee35d0f2e3bdc5b63d5c0ac253867fc4fed16143d631587e724c1f0ce75d0"
+    },
+    "box-close-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "boxbody",
+          "box",
+          "boxbodytop",
+          "top_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "ddaa39173e3ce2f52f9467f92366678fe1afba94958b39be1d8b4622261f0af7"
+    },
+    "button-press-topdown-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "buttonbox",
+          "button"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "btnbox_joint",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "64379b0c209fd67eaa8d4561d26a578ca35638e356f98e4c521035703fe8d4bb"
+    },
+    "button-press-topdown-wall-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "buttonbox",
+          "button",
+          "wall",
+          "<corpo 37>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "btnbox_joint",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "e42f6b24316f924211ddfb5b9e7f0bd6f24482a7938d26ef86bf87085e67e365"
+    },
+    "button-press-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "buttonbox",
+          "button"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "btnbox_joint",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "c1037dcb69b4026a11c64380150d0a6a5dee8930c351ab4fbdf90dee2a775296"
+    },
+    "button-press-wall-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "buttonbox",
+          "button",
+          "wall",
+          "<corpo 37>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "btnbox_joint",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "5796d3fa8cf9b08ceb800a5a80beff3f9ef20244acbcae4b6e121bce1748977c"
+    },
+    "coffee-button-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "mug",
+          "coffee_machine",
+          "coffeemachine",
+          "cm_link",
+          "cmbutton"
+        ],
+        "giunti": [
+          [
+            "<giunto 0>",
+            0,
+            0,
+            0
+          ],
+          [
+            "right_j0",
+            3,
+            7,
+            6
+          ],
+          [
+            "right_j1",
+            3,
+            8,
+            7
+          ],
+          [
+            "right_j2",
+            3,
+            9,
+            8
+          ],
+          [
+            "right_j3",
+            3,
+            10,
+            9
+          ],
+          [
+            "right_j4",
+            3,
+            11,
+            10
+          ],
+          [
+            "right_j5",
+            3,
+            12,
+            11
+          ],
+          [
+            "right_j6",
+            3,
+            13,
+            12
+          ],
+          [
+            "r_close",
+            2,
+            14,
+            13
+          ],
+          [
+            "l_close",
+            2,
+            15,
+            14
+          ],
+          [
+            "goal_slidey",
+            2,
+            16,
+            15
+          ]
+        ],
+        "nq": 17,
+        "nv": 16
+      },
+      "sha256_stati": "68dd2fba2428682dd91d2b0152b2ae297152dca661cd39cba85c3d022162749d"
+    },
+    "coffee-pull-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "mug",
+          "coffee_machine",
+          "coffeemachine",
+          "cm_link",
+          "cmbutton"
+        ],
+        "giunti": [
+          [
+            "<giunto 0>",
+            0,
+            0,
+            0
+          ],
+          [
+            "right_j0",
+            3,
+            7,
+            6
+          ],
+          [
+            "right_j1",
+            3,
+            8,
+            7
+          ],
+          [
+            "right_j2",
+            3,
+            9,
+            8
+          ],
+          [
+            "right_j3",
+            3,
+            10,
+            9
+          ],
+          [
+            "right_j4",
+            3,
+            11,
+            10
+          ],
+          [
+            "right_j5",
+            3,
+            12,
+            11
+          ],
+          [
+            "right_j6",
+            3,
+            13,
+            12
+          ],
+          [
+            "r_close",
+            2,
+            14,
+            13
+          ],
+          [
+            "l_close",
+            2,
+            15,
+            14
+          ],
+          [
+            "goal_slidey",
+            2,
+            16,
+            15
+          ]
+        ],
+        "nq": 17,
+        "nv": 16
+      },
+      "sha256_stati": "fe543dd8bf4169427485eb335a8007edf295150ad76912e19342147e5908c51a"
+    },
+    "coffee-push-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "mug",
+          "coffee_machine",
+          "coffeemachine",
+          "cm_link",
+          "cmbutton"
+        ],
+        "giunti": [
+          [
+            "<giunto 0>",
+            0,
+            0,
+            0
+          ],
+          [
+            "right_j0",
+            3,
+            7,
+            6
+          ],
+          [
+            "right_j1",
+            3,
+            8,
+            7
+          ],
+          [
+            "right_j2",
+            3,
+            9,
+            8
+          ],
+          [
+            "right_j3",
+            3,
+            10,
+            9
+          ],
+          [
+            "right_j4",
+            3,
+            11,
+            10
+          ],
+          [
+            "right_j5",
+            3,
+            12,
+            11
+          ],
+          [
+            "right_j6",
+            3,
+            13,
+            12
+          ],
+          [
+            "r_close",
+            2,
+            14,
+            13
+          ],
+          [
+            "l_close",
+            2,
+            15,
+            14
+          ],
+          [
+            "goal_slidey",
+            2,
+            16,
+            15
+          ]
+        ],
+        "nq": 17,
+        "nv": 16
+      },
+      "sha256_stati": "0910b51fd4bde13caea24b3d0c057c0b4e04e057f0357b5e29602371ced25522"
+    },
+    "dial-turn-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "dial",
+          "<corpo 34>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "knob_Joint_1",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "51f61f20caf31e75282c63e250b0b00c69d2e98c0faee443cb1b02cdb616aed1"
+    },
+    "disassemble-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "RoundNut",
+          "asmbly_peg",
+          "peg"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "cb00716f91abd40a2924128a6560f1dd0c102b6be88854012d7c9783865269be"
+    },
+    "door-close-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "door",
+          "doorlockB",
+          "door_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "doorjoint",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "1e9cd4b30a356cf53ddee5c661b3af5fc9e82c24f389e6a94f90fb1e0a3d8e0f"
+    },
+    "door-lock-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "door",
+          "doorlockA",
+          "door_link",
+          "lock_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "9aae8ad7f89afe92b625cddc41c9acb1d242016e748c0115f69703cb96893d35"
+    },
+    "door-open-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "door",
+          "doorlockB",
+          "door_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "doorjoint",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "db6b9515cbed5e8499be1017fa31bebb5d39bdf8de7e98b4ba06b962715769fb"
+    },
+    "door-unlock-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "door",
+          "doorlockA",
+          "door_link",
+          "lock_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "6064f036bafd65b8f5bb0fd4608f525d1b86f4627f6bcae0fa3e3becbd29326c"
+    },
+    "drawer-close-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "drawer",
+          "<corpo 34>",
+          "drawercase_link",
+          "drawer_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "goal_slidey",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "1b9cd40048b72f40d8eedcd24c1a50397626b1c508f3f5a8e54397d3f2283a49"
+    },
+    "drawer-open-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "drawer",
+          "<corpo 34>",
+          "drawercase_link",
+          "drawer_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "goal_slidey",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "b6a666a4b685c55014e7d015a9863587f975eaa872f2c8423fa99a3fab2c94d0"
+    },
+    "faucet-close-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "faucetBase",
+          "<corpo 34>",
+          "faucet_link",
+          "faucet_link2"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "knob_Joint_1",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "ce00bad31a0b9a2f4ec18dfe3072ce56cf964eead9d14240d745925c5a9c1c5e"
+    },
+    "faucet-open-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "faucetBase",
+          "<corpo 34>",
+          "faucet_link",
+          "faucet_link2"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "knob_Joint_1",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "c8f48bfd372341f97fe5901311cb8132881fe83d07641fb0a373c25544aae706"
+    },
+    "hammer-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "hammerbody",
+          "hammer",
+          "box",
+          "hammerblock",
+          "nail_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ],
+          [
+            "NailSlideJoint",
+            2,
+            16,
+            15
+          ]
+        ],
+        "nq": 17,
+        "nv": 16
+      },
+      "sha256_stati": "e9347f9c16539a1beef4b0d7dfdaa9a42ce3b7e67d6361f8bc1a8c63a92f0e36"
+    },
+    "hand-insert-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "obj"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "4989eabfe7352c67f5da527c36bba9dd8bd4efef36c7366fa576689fc450e29e"
+    },
+    "handle-press-side-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "hdlprs",
+          "handle_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "1b6c2dfd453de380d5b5751cbd4323673d4970a0590858f01538a5365b1178cd"
+    },
+    "handle-press-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "hdlprs",
+          "handle_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "0349acf40cfd5981ed7623b88acab47561a2fd2b23ff3adb7c43181784e95209"
+    },
+    "handle-pull-side-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "hdlprs",
+          "handle_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "3a904a997d8dfbd2d9762388f83d4cb48539a507a4875831c4a2175142f5df2b"
+    },
+    "handle-pull-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "box",
+          "hdlprs",
+          "handle_link"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "663b3ce86e6177a1daaf1ea4f9c5f76cbce497ec82a010db06e023775418aeab"
+    },
+    "lever-pull-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "lever",
+          "<corpo 34>",
+          "lever_link1"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "LeverAxis",
+            3,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "7046f54f54c1f9db6242ddc83b7a1ca83e9cb3883747dcdbb06c94eaa63ff628"
+    },
+    "peg-insert-side-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "peg",
+          "box",
+          "<corpo 35>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "86f760765fe291a754ecca6311581dcbef6a687aab953285e5059fc84d5b18be"
+    },
+    "peg-unplug-side-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "plug1",
+          "plug",
+          "box",
+          "plug_wall"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "5b0150df08917e9082b3bc52066f678e47c52b5139e24440e55aedff37d5ccd0"
+    },
+    "pick-out-of-hole-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "<corpo 34>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "92c271fa3244153638d0b88ddee213d29c4dce278b8862db0e651c72605b30dc"
+    },
+    "pick-place-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "d5f4681e630f57d61c294a14d8672bffee5c2f0a537d7de7b75e5e25ae760dd3"
+    },
+    "pick-place-wall-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "wall"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "ebcb7113337e5edd04809436308812cb370aaa27557d62fe9fea91f06af31967"
+    },
+    "plate-slide-back-side-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "puck_channel",
+          "<corpo 34>",
+          "puck_goal",
+          "<corpo 36>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "goal_slidex",
+            2,
+            9,
+            9
+          ],
+          [
+            "goal_slidey",
+            2,
+            10,
+            10
+          ]
+        ],
+        "nq": 11,
+        "nv": 11
+      },
+      "sha256_stati": "ee13d629ae76bb3c45bef4615cdca1467db7467cf0ec3aa72d77523d572ce728"
+    },
+    "plate-slide-back-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "puck_channel",
+          "<corpo 34>",
+          "puck_goal",
+          "<corpo 36>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "goal_slidex",
+            2,
+            9,
+            9
+          ],
+          [
+            "goal_slidey",
+            2,
+            10,
+            10
+          ]
+        ],
+        "nq": 11,
+        "nv": 11
+      },
+      "sha256_stati": "32c792078cd181cc4b97030e18e971df2292a0df0e095f7c5869a2cdaffa80ea"
+    },
+    "plate-slide-side-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "puck_channel",
+          "<corpo 34>",
+          "puck_goal",
+          "<corpo 36>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "goal_slidex",
+            2,
+            9,
+            9
+          ],
+          [
+            "goal_slidey",
+            2,
+            10,
+            10
+          ]
+        ],
+        "nq": 11,
+        "nv": 11
+      },
+      "sha256_stati": "650bda191cca3a49c2e8896172b16881f146e673b9d97ee1d6718e8715e5b284"
+    },
+    "plate-slide-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "puck_channel",
+          "<corpo 34>",
+          "puck_goal",
+          "<corpo 36>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "goal_slidex",
+            2,
+            9,
+            9
+          ],
+          [
+            "goal_slidey",
+            2,
+            10,
+            10
+          ]
+        ],
+        "nq": 11,
+        "nv": 11
+      },
+      "sha256_stati": "08a32abd4bfb48b234c725c4cce58f50790e3c062b4193f5ebe6069f4988a557"
+    },
+    "push-back-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "5531b0c12a23b32799d0d87f29da2488d233e3056862b9c38626c02740e8269f"
+    },
+    "push-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "a414ac478a7ae8d8f956aaf72d61bbcda343c7cd19cc871c0d574ddae6742084"
+    },
+    "push-wall-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "wall"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "383fd86cfe83e9b9eaccc5f89fc5841115101d860b2a9f7401498c2d6e78da3b"
+    },
+    "reach-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "d5f4681e630f57d61c294a14d8672bffee5c2f0a537d7de7b75e5e25ae760dd3"
+    },
+    "reach-wall-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "wall"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "6643ec144567675b73b790b8ce36b9162a696ca715b855db11e683ec2bea9508"
+    },
+    "shelf-place-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "shelf",
+          "<corpo 35>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "eab9d359fec15de66dfe9712289d8965bb9b0086de0e519ee6b8411254e43006"
+    },
+    "soccer-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "soccer_ball",
+          "soccer_ball1",
+          "goal_whole",
+          "soccer_goal"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "b4359af11cc441fcf9765b1403fa8223beda769057d6b6c78cf588856930a9bc"
+    },
+    "stick-pull-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "stick",
+          "<corpo 34>",
+          "object",
+          "<corpo 36>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ],
+          [
+            "obj_slidex",
+            2,
+            16,
+            15
+          ],
+          [
+            "obj_slidey",
+            2,
+            17,
+            16
+          ]
+        ],
+        "nq": 18,
+        "nv": 17
+      },
+      "sha256_stati": "f2169a20edea35d77bdf4918f67788b8eb17956a855345309f63af2f0a72fdaf"
+    },
+    "stick-push-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "stick",
+          "<corpo 34>",
+          "object",
+          "<corpo 36>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ],
+          [
+            "obj_slidex",
+            2,
+            16,
+            15
+          ],
+          [
+            "obj_slidey",
+            2,
+            17,
+            16
+          ]
+        ],
+        "nq": 18,
+        "nv": 17
+      },
+      "sha256_stati": "cd1306a50ce9ba28549539201eac19b3bdad625f7f9e4ad8def9349fce5129dd"
+    },
+    "sweep-into-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "obj"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "objjoint",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "d5c0a5a2cdfd56561c09e5a0ad7bd90caac0df132847115f8c49a02fd4bff48e"
+    },
+    "sweep-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "obj",
+          "<corpo 34>"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "<giunto 9>",
+            0,
+            9,
+            9
+          ]
+        ],
+        "nq": 16,
+        "nv": 15
+      },
+      "sha256_stati": "f448a89136a572ec0ce5880a87d0000e63494bab7313e51d1ec304adeb711fd3"
+    },
+    "window-close-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "window",
+          "<corpo 34>",
+          "windowb_a",
+          "windowb_b"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "window_slide",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "33a01bf37743b8e785642565be1273eea51d8d53ede765137bfef298842bab6a"
+    },
+    "window-open-v3": {
+      "schema": {
+        "corpi": [
+          "tablelink",
+          "RetainingWall",
+          "window",
+          "<corpo 34>",
+          "windowb_a",
+          "windowb_b"
+        ],
+        "giunti": [
+          [
+            "right_j0",
+            3,
+            0,
+            0
+          ],
+          [
+            "right_j1",
+            3,
+            1,
+            1
+          ],
+          [
+            "right_j2",
+            3,
+            2,
+            2
+          ],
+          [
+            "right_j3",
+            3,
+            3,
+            3
+          ],
+          [
+            "right_j4",
+            3,
+            4,
+            4
+          ],
+          [
+            "right_j5",
+            3,
+            5,
+            5
+          ],
+          [
+            "right_j6",
+            3,
+            6,
+            6
+          ],
+          [
+            "r_close",
+            2,
+            7,
+            7
+          ],
+          [
+            "l_close",
+            2,
+            8,
+            8
+          ],
+          [
+            "window_slide",
+            2,
+            9,
+            9
+          ]
+        ],
+        "nq": 10,
+        "nv": 10
+      },
+      "sha256_stati": "f4c98502054d6612d985bb6ec9c6e0548c90bc7ad69a660582993fcd3eb0c359"
+    }
+  }
+}

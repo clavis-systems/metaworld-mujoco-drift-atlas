@@ -1,0 +1,87 @@
+{
+  "suite": "aloha",
+  "semi": 50,
+  "passi": 100,
+  "task": {
+    "AlohaInsertion-v0": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 50,
+          "colpiti": 0,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 0,
+          "sfiorati": 50,
+          "max_oggetti_cm": 0.01068936093897193
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 3366.065202824748
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 50,
+          "sfiorati": 0,
+          "max_oggetti_cm": 3366.065202824748
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 0,
+        "semi_con_cambio_success": 0,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 0,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 0,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    },
+    "AlohaTransferCube-v0": {
+      "classe_task": "colpito",
+      "fasi": {
+        "reset": {
+          "identici": 50,
+          "colpiti": 0,
+          "sfiorati": 0,
+          "max_oggetti_cm": 0.0
+        },
+        "zero_K": {
+          "identici": 0,
+          "colpiti": 1,
+          "sfiorati": 49,
+          "max_oggetti_cm": 0.17159607993222173
+        },
+        "casuale_K": {
+          "identici": 0,
+          "colpiti": 47,
+          "sfiorati": 3,
+          "max_oggetti_cm": 3628.8140399481904
+        },
+        "traiettoria": {
+          "identici": 0,
+          "colpiti": 47,
+          "sfiorati": 3,
+          "max_oggetti_cm": 3628.8140399481904
+        }
+      },
+      "reward_e_success": {
+        "passi_0_a_1": 0,
+        "passi_1_a_0": 1,
+        "semi_con_cambio_success": 1,
+        "semi_successo_almeno_una_volta_0_a_1": 0,
+        "semi_successo_almeno_una_volta_1_a_0": 1,
+        "semi_successo_finale_0_a_1": 0,
+        "semi_successo_finale_1_a_0": 0,
+        "semi_riusciti_almeno_una_volta_A": 1,
+        "semi_riusciti_almeno_una_volta_B": 0
+      }
+    }
+  }
+}
