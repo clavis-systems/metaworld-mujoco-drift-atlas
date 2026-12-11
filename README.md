@@ -9,8 +9,9 @@ same. This follows my [LIBERO drift atlas](https://github.com/clavis-systems/lib
 same for LIBERO.
 
 **Short answer.** In two MetaWorld tasks, `stick-pull-v3` and `stick-push-v3`, the thermos does not move after reset
-with 3.3.7, and it is already sliding after reset with 3.8.1 and 3.15.0, in every episode I ran, also with LeRobot's own reset sequence. The cause is a reset bug in MetaWorld ([#584](https://github.com/Farama-Foundation/Metaworld/pull/584))
-that only shows from MuJoCo 3.7.0 on, among the versions I tried. With MetaWorld's scripted expert policies the
+with 3.3.7, and it is already sliding after reset with 3.8.1 and 3.15.0, in every episode I ran, also with LeRobot's own reset sequence. The cause: during reset the hand hits the thermos (only from MuJoCo 3.7.0 on, among the
+versions I tried), and a reset bug in MetaWorld ([#584](https://github.com/Farama-Foundation/Metaworld/pull/584)) does not clear its
+x velocity. With MetaWorld's scripted expert policies the
 success counts do not change, but in stick-push the policy succeeds earlier. In the other tasks the objects either
 do not move differently at all or differ by up to 7.9 cm (drawer-close), and no success count changes significantly.
 
